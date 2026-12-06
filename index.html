@@ -8,7 +8,16 @@
     <script src="./script.js" defer></script>
 </head>
 <body>
-    <header>HEADER</header>
+    <header>
+        <div id="cart">
+            <button id="cartButton" onclick="openCart()">
+                <img src="./shopping-cart.svg" alt="catr">
+            </button>
+            <div id="cartProducts" class="hide">
+                Cart is empty
+            </div>
+        </div>
+    </header>
     <main>
         <div class="produtcs"></div>
     </main>

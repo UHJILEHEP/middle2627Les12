@@ -4,10 +4,52 @@
     box-sizing: border-box;
 }
 
+header{
+    display: flex;
+    width: 100%;
+    justify-content: end;
+}
+
 .products{
     display: grid;
 }
 
 .productPhoto{
     height: 200px;
+}
+
+#cart{
+    display: flex;
+    flex-direction: column;
+    align-items: end;
+}
+
+#cartButton{
+    width:fit-content;
+}
+
+#cartProducts{
+    width: 250px;
+    position:absolute;
+    top:4.6rem;
+    right: 0;
+    border: 2px black solid;
+    border-radius: .5rem;
+}
+
+#cartProducts::before{
+    content: '';
+    border: transparent solid 16px;
+    border-bottom: solid black 16px;
+    position: relative;
+    top: -2.2rem;
+    left: 13rem;
+    z-index: -1;
+}
+#cartButton img{
+    height: 50px;
+}
+
+.hide{
+    display: none;
 }
