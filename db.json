@@ -10,14 +10,14 @@
         {
             "id":2,
             "name": "Makar",
-            "surname":"makaroshka",
+            "nickname":"makaroshka",
             "photo_url":"https://avatars.githubusercontent.com/u/152212618?v=4",
             "balance":228
         },
         {
             "id":3,
             "name": "Egor",
-            "surname":"Kozmenko",
+            "nickname":"Kozmenko",
             "photo_url":"https://avatars.githubusercontent.com/u/351141403?v=4&size=64",
             "balance":0
         },
